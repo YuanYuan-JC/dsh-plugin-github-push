@@ -36,6 +36,22 @@ git clone https://github.com/YuanYuan-JC/dsh-plugin-github-push.git
 
 首次推送新仓库会先 bootstrap 默认分支（此时还没有可供 PR 的 base），随后推送才走 `dsh/<package-name>` + PR。
 
+## 插件市场索引
+
+本仓库自带一个 DSH 插件索引（format 1），不依赖 npm 发布：
+
+```text
+https://raw.githubusercontent.com/YuanYuan-JC/dsh-plugin-github-push/main/market/index.json
+```
+
+使用方式：
+
+1. 在 DSH 的 **Plugins → Experimental plugins** 中启用 **Custom plugin indexes**。
+2. 打开 **Discover**，选择 **Add index source**，填入上面的 URL。
+3. 在索引中安装或更新 `dsh-plugin-github-push`（索引中的版本通过 Git commit 安装）。
+
+索引文件是 [`market/index.json`](market/index.json)，新版本发布后需要把对应版本与 commit 加进去。
+
 ## 配置
 
 见 [`docs/DETAIL.md`](docs/DETAIL.md)。常用：

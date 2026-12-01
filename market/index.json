@@ -1,0 +1,50 @@
+{
+  "format": 1,
+  "title": {
+    "en": "dsh-plugin-github-push",
+    "zh": "推送到 GitHub"
+  },
+  "description": {
+    "en": "Explicit GitHub push for DeepSeek Harness: commit only on request, create a feature branch and pull request, and track it in the conversation.",
+    "zh": "DeepSeek Harness 的显式 GitHub 推送插件：只在请求时提交，自动创建功能分支与 PR，并绑定回会话跟踪。"
+  },
+  "plugins": [
+    {
+      "name": "dsh-plugin-github-push",
+      "title": {
+        "en": "Push to GitHub",
+        "zh": "推送到 GitHub"
+      },
+      "description": {
+        "en": "Commit and push the current project to GitHub only when you ask, then create the repository and pull request and hand it to the change-request panel for tracking.",
+        "zh": "只在你发出推送指令时提交并推送当前项目；按需自动创建 GitHub 仓库、建立 PR，并在会话的变更请求面板中跟踪。"
+      },
+      "icon": "icon.svg",
+      "author": "YuanYuan-JC",
+      "homepage": "https://github.com/YuanYuan-JC/dsh-plugin-github-push#readme",
+      "repository": {
+        "url": "https://github.com/YuanYuan-JC/dsh-plugin-github-push"
+      },
+      "versions": [
+        {
+          "version": "0.6.1",
+          "publishTimestamp": 1795077681,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/YuanYuan-JC/dsh-plugin-github-push",
+            "commit": "eb3e4f64dd2a4cdee39a35d1c9a7f8b753627559"
+          }
+        },
+        {
+          "version": "0.6.0",
+          "publishTimestamp": 1795077064,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/YuanYuan-JC/dsh-plugin-github-push",
+            "commit": "eda5449968eadb3d8a67ff3a4756f4662cd649c4"
+          }
+        }
+      ]
+    }
+  ]
+}
